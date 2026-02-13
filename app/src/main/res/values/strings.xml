@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+    
+    <!-- Status -->
+    <string name="status_running">Service Running</string>
+    <string name="status_stopped">Service Stopped</string>
+    <string name="status_icon_desc">Service status icon</string>
+    
+    <!-- Buttons -->
+    <string name="start_service">START</string>
+    <string name="stop_service">STOP</string>
+    <string name="save">Save</string>
+    
+    <!-- Destinations -->
+    <string name="forward_to">Forward To:</string>
+    <string name="telegram">Telegram</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="both">Both</string>
+    
+    <!-- Telegram Config -->
+    <string name="telegram_config">Telegram Configuration</string>
+    <string name="bot_token_hint">Bot Token (e.g., 123456:ABC-DEF…)</string>
+    <string name="chat_id_hint">Chat ID (e.g., -100123456789)</string>
+    
+    <!-- WhatsApp Config -->
+    <string name="whatsapp_config">WhatsApp Configuration</string>
+    <string name="phone_hint">Phone Number (e.g., +1234567890)</string>
+    <string name="whatsapp_note">Note: WhatsApp will open with pre-filled message. You need to tap send manually.</string>
+    
+    <!-- Help -->
+    <string name="help_text">How to get Telegram Bot Token:\n1. Message @BotFather on Telegram\n2. Send /newbot and follow instructions\n3. Copy the token provided\n\nHow to get Chat ID:\n1. Message @userinfobot on Telegram\n2. It will reply with your chat ID</string>
+</resources>
